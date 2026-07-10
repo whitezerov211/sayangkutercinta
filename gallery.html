@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ffdce8,#fff7fa,#ffeef6);
+overflow-x:hidden;
+color:#444;
+}
+.blur{position:fixed;width:320px;height:320px;border-radius:50%;filter:blur(100px);opacity:.35;z-index:-1}
+.b1{left:-120px;top:-120px;background:#ff7cab}
+.b2{right:-120px;bottom:-120px;background:#ffc9df}
+header{text-align:center;padding:70px 20px 30px}
+h1{font-family:"Dancing Script",cursive;font-size:58px;color:#ff3f7e}
+header p{margin-top:10px}
+.gallery{max-width:1150px;margin:auto;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{
+background:rgba(255,255,255,.35);
+backdrop-filter:blur(10px);
+border-radius:24px;
+padding:14px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.35s;
+}
+.card:hover{transform:translateY(-8px)}
+.card img{
+width:100%;
+height:360px;
+object-fit:cover;
+border-radius:18px;
+display:block;
+}
+.caption{text-align:center;padding:14px 8px 8px;font-weight:600}
+.next{text-align:center;padding:55px}
+button{
+padding:16px 38px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+background:linear-gradient(135deg,#ff4d88,#ff82b1);
+color:#fff;
+font-size:18px;
+font-weight:600;
+}
+@media(max-width:768px){
+h1{font-size:42px}
+.card img{height:280px}
+}
+</style>
+</head>
+<body>
+
+<div class="blur b1"></div>
+<div class="blur b2"></div>
+
+<audio id="bgMusic" autoplay loop>
+<source src="assets/music/birthday.mpeg" type="audio/mpeg">
+</audio>
+
+<header data-aos="fade-down">
+<h1>Sayangku Tercinta ❤️</h1>
+<p>Terima kasih sudah mengisi hari-hariku dengan senyuman.</p>
+</header>
+
+<section class="gallery">
+<div class="card" data-aos="fade-up"><img src="assets/photos/foto1.jpeg"><div class="caption">Senyummu adalah favoritku ❤️</div></div>
+<div class="card" data-aos="fade-up" data-aos-delay="100"><img src="assets/photos/foto2.jpeg"><div class="caption">Selalu cantik di setiap momen 🌸</div></div>
+<div class="card" data-aos="fade-up" data-aos-delay="200"><img src="assets/photos/foto3.jpg"><div class="caption">Pesonamu tidak pernah pudar 💕</div></div>
+<div class="card" data-aos="fade-up" data-aos-delay="300"><img src="assets/photos/foto4.jpeg"><div class="caption">Kamu sangat imut bagiku 🥰</div></div>
+<div class="card" data-aos="fade-up" data-aos-delay="400"><img src="assets/photos/foto5.jpg"><div class="caption">Selalu memikat di mataku ❤️</div></div>
+<div class="card" data-aos="fade-up" data-aos-delay="500"><img src="assets/photos/foto7.jpg"><div class="caption">Happy Birthday Sayang 🎂</div></div>
+</section>
+
+<div class="next" data-aos="zoom-in">
+<button onclick="location.href='letter.html'">💌 Lanjut ke Ucapan</button>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:1000,once:true});
+
+// ===========================
+// Musik
+// ===========================
+
+const music = document.getElementById("bgMusic");
+
+// Ambil posisi terakhir lagu
+const savedTime = localStorage.getItem("musicTime");
+
+if(savedTime){
+    music.currentTime = parseFloat(savedTime);
+}
+
+// Putar musik
+music.play().catch(()=>{
+
+    document.body.addEventListener("click", ()=>{
+
+        music.play();
+
+    },{once:true});
+
+});
+
+// Simpan posisi lagu setiap 1 detik
+setInterval(()=>{
+
+    localStorage.setItem("musicTime", music.currentTime);
+
+},1000);
+
+let y = 0;
+
+const autoScroll = setInterval(() => {
+
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+
+    y += 1;
+
+    window.scrollTo({
+        top: y,
+        behavior: "instant"
+    });
+
+    // Jika sudah sampai bawah
+    if (y >= max) {
+
+        clearInterval(autoScroll);
+
+    }
+
+}, 25);
+</script>
+
+</body>
+</html>

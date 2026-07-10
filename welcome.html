@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Welcome My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(135deg,#ffdbe8,#fff6fa,#ffeff5);
+
+height:100vh;
+
+overflow:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+}
+
+/*==============================
+BACKGROUND
+==============================*/
+
+.blur1{
+
+position:absolute;
+
+width:420px;
+height:420px;
+
+background:#ff74a8;
+
+left:-160px;
+top:-160px;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+opacity:.40;
+
+}
+
+.blur2{
+
+position:absolute;
+
+width:350px;
+height:350px;
+
+background:#ffc5df;
+
+right:-120px;
+bottom:-120px;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+opacity:.45;
+
+}
+
+/*==============================
+GLASS CARD
+==============================*/
+
+.card{
+
+position:relative;
+
+z-index:10;
+
+width:90%;
+max-width:650px;
+
+padding:55px 45px;
+
+background:rgba(255,255,255,.28);
+
+backdrop-filter:blur(12px);
+
+border-radius:35px;
+
+border:1px solid rgba(255,255,255,.35);
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.12);
+
+text-align:center;
+
+}
+
+/*==============================
+TITLE
+==============================*/
+
+.small{
+
+font-size:18px;
+
+letter-spacing:2px;
+
+color:#ff4b87;
+
+margin-bottom:10px;
+
+text-transform:uppercase;
+
+}
+
+.title{
+
+font-family:'Dancing Script',cursive;
+
+font-size:65px;
+
+color:#ff2f74;
+
+margin-bottom:15px;
+
+}
+
+.name{
+
+font-size:38px;
+
+font-weight:700;
+
+color:#ff2d73;
+
+margin-bottom:25px;
+
+}
+
+.typing{
+
+font-size:19px;
+
+color:#555;
+
+line-height:34px;
+
+min-height:140px;
+
+}
+
+/*==============================
+BUTTON
+==============================*/
+
+button{
+
+margin-top:40px;
+
+padding:16px 48px;
+
+border:none;
+
+border-radius:60px;
+
+background:
+linear-gradient(135deg,#ff4d88,#ff79aa);
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.4s;
+
+box-shadow:
+0 12px 30px rgba(255,80,140,.35);
+
+}
+
+button:hover{
+
+transform:
+translateY(-5px)
+scale(1.03);
+
+box-shadow:
+0 20px 45px rgba(255,80,140,.45);
+
+}
+
+/*==============================
+FOOTER
+==============================*/
+
+.footer{
+
+margin-top:30px;
+
+font-size:14px;
+
+color:#777;
+
+}
+
+/*==============================
+HEART
+==============================*/
+
+.heart{
+
+position:absolute;
+
+color:#ff5b94;
+
+opacity:.55;
+
+pointer-events:none;
+
+animation:float linear infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:
+translateY(120vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:.7;
+
+}
+
+100%{
+
+transform:
+translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+/*==============================
+SAKURA
+==============================*/
+
+.sakura{
+
+position:absolute;
+
+pointer-events:none;
+
+animation:fall linear infinite;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:
+translateY(-40px)
+rotate(0deg);
+
+}
+
+100%{
+
+transform:
+translateY(120vh)
+rotate(360deg);
+
+}
+
+}
+
+/*==============================
+STAR
+==============================*/
+
+.star{
+
+position:absolute;
+
+width:3px;
+
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 2.5s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.2;
+
+transform:scale(.7);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.6);
+
+}
+
+}
+
+/*==============================
+FADE
+==============================*/
+
+.fade{
+
+animation:fade 1.5s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:768px){
+
+.card{
+
+padding:35px 25px;
+
+}
+
+.small{
+
+font-size:14px;
+
+}
+
+.title{
+
+font-size:45px;
+
+}
+
+.name{
+
+font-size:28px;
+
+}
+
+.typing{
+
+font-size:16px;
+
+line-height:30px;
+
+min-height:170px;
+
+}
+
+button{
+
+width:100%;
+
+padding:15px;
+
+font-size:17px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="blur1"></div>
+<div class="blur2"></div>
+
+<!-- Audio -->
+<audio id="bgMusic" loop>
+    <source src="assets/music/birthday.mpeg" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+</audio>
+
+<div class="card fade" data-aos="zoom-in">
+
+    <div class="small">
+        ❤️ Welcome ❤️
+    </div>
+
+    <div class="title">
+        Happy Birthday
+    </div>
+
+    <div class="name">
+        Nur Azizah 
+    </div>
+
+    <div class="typing">
+        <span id="typingText"></span>
+    </div>
+
+    <button id="nextButton" onclick="goNext()">
+        💕 Lanjutkan Perjalanan
+    </button>
+
+    <div class="footer">
+        Dibuat dengan penuh cinta hanya untukmu ❤️
+    </div>
+
+</div>
+
+<!-- Library AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+// ===========================
+// AOS
+// ===========================
+
+AOS.init({
+    duration:1200,
+    once:true,
+    easing:"ease-in-out"
+});
+
+// ===========================
+// Musik
+// ===========================
+
+const music = document.getElementById("bgMusic");
+
+// Mulai lagu selalu dari awal
+music.currentTime = 0;
+
+// Hapus posisi lagu lama
+localStorage.removeItem("musicTime");
+
+// Putar musik
+window.addEventListener("load", () => {
+
+    const playPromise = music.play();
+
+    if(playPromise !== undefined){
+
+        playPromise.catch(() => {
+
+            document.body.addEventListener("click", startMusic,{once:true});
+            document.body.addEventListener("touchstart", startMusic,{once:true});
+
+        });
+
+    }
+
+});
+
+function startMusic(){
+
+    music.play();
+
+}
+
+// Simpan posisi lagu setiap 1 detik
+setInterval(()=>{
+
+    localStorage.setItem("musicTime", music.currentTime);
+
+},1000);
+
+// ===========================
+// Typewriter
+// ===========================
+
+const message =
+`Selamat datang sayangku.
+
+Hari ini adalah hari yang sangat spesial.
+
+Aku membuat sebuah hadiah kecil ini khusus untukmu.
+
+Semoga setiap halaman yang akan kamu lihat bisa membuatmu tersenyum.
+
+Selamat ulang tahun cintaku.
+
+Semoga semua impianmu tercapai.
+
+Aku selalu mendoakan yang terbaik untukmu.
+
+Sekarang...
+
+Yuk lanjut melihat hadiah kecil dariku.`;
+
+const typing = document.getElementById("typingText");
+
+let index = 0;
+
+function typeWriter(){
+
+    if(index < message.length){
+
+        typing.innerHTML += message.charAt(index);
+
+        index++;
+
+        setTimeout(typeWriter,45);
+
+    }
+
+}
+
+typeWriter();
+
+// ===========================
+// Floating Heart
+// ===========================
+
+const heartTotal =
+window.innerWidth < 768 ? 6 : 12;
+
+for(let i=0;i<heartTotal;i++){
+
+    const heart = document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"%";
+
+    heart.style.fontSize=(18+Math.random()*18)+"px";
+
+    heart.style.animationDuration=(8+Math.random()*5)+"s";
+
+    heart.style.animationDelay=Math.random()*5+"s";
+
+    document.body.appendChild(heart);
+
+}
+
+// ===========================
+// Sakura
+// ===========================
+
+const sakuraTotal =
+window.innerWidth < 768 ? 6 : 10;
+
+for(let i=0;i<sakuraTotal;i++){
+
+    const sakura=document.createElement("div");
+
+    sakura.className="sakura";
+
+    sakura.innerHTML="🌸";
+
+    sakura.style.left=Math.random()*100+"%";
+
+    sakura.style.fontSize=(18+Math.random()*10)+"px";
+
+    sakura.style.animationDuration=(10+Math.random()*5)+"s";
+
+    sakura.style.animationDelay=Math.random()*5+"s";
+
+    document.body.appendChild(sakura);
+
+}
+
+// ===========================
+// Sparkle
+// ===========================
+
+const starTotal =
+window.innerWidth < 768 ? 18 : 35;
+
+for(let i=0;i<starTotal;i++){
+
+    const star=document.createElement("div");
+
+    star.className="star";
+
+    star.style.left=Math.random()*100+"%";
+
+    star.style.top=Math.random()*100+"%";
+
+    star.style.animationDelay=Math.random()*3+"s";
+
+    document.body.appendChild(star);
+
+}
+
+// ===========================
+// Tombol Next
+// ===========================
+
+function goNext(){
+
+    document.body.style.transition="0.8s";
+
+    document.body.style.opacity="0";
+
+    setTimeout(()=>{
+
+        window.location.href="gallery.html";
+
+    },800);
+
+}
+
+</script>
+
+</body>
+</html>

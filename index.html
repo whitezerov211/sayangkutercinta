@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:linear-gradient(135deg,#ffdce8,#fff6f9,#ffeef5);
+
+overflow:hidden;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+}
+
+/* Background Blur */
+
+.blur1{
+
+position:absolute;
+
+width:350px;
+height:350px;
+
+background:#ff77a8;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+top:-120px;
+left:-120px;
+
+opacity:.45;
+
+}
+
+.blur2{
+
+position:absolute;
+
+width:320px;
+height:320px;
+
+background:#ffc4dd;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+bottom:-120px;
+right:-120px;
+
+opacity:.45;
+
+}
+
+/* Glass Card */
+
+.card{
+
+position:relative;
+
+z-index:5;
+
+width:90%;
+
+max-width:520px;
+
+padding:50px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.28);
+
+backdrop-filter:blur(10px);
+
+box-shadow:0 15px 45px rgba(0,0,0,.12);
+
+text-align:center;
+
+}
+
+/* Title */
+
+.title{
+
+font-family:'Dancing Script',cursive;
+
+font-size:60px;
+
+color:#ff4c87;
+
+margin-bottom:10px;
+
+}
+
+.subtitle{
+
+font-size:20px;
+
+color:#666;
+
+margin-bottom:25px;
+
+}
+
+.name{
+
+font-size:35px;
+
+font-weight:700;
+
+color:#ff2f73;
+
+margin-bottom:20px;
+
+}
+
+.desc{
+
+font-size:16px;
+
+line-height:32px;
+
+color:#555;
+
+margin-bottom:35px;
+
+}
+
+/* Button */
+
+button{
+
+padding:16px 40px;
+
+border:none;
+
+border-radius:60px;
+
+background:linear-gradient(135deg,#ff4d88,#ff7db3);
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:0 12px 30px rgba(255,90,140,.3);
+
+}
+
+button:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 20px 40px rgba(255,90,140,.45);
+
+}
+
+/* Footer */
+
+.footer{
+
+margin-top:25px;
+
+font-size:14px;
+
+color:#777;
+
+}
+
+/* Floating Hearts */
+
+.heart{
+
+position:absolute;
+
+font-size:20px;
+
+opacity:.55;
+
+animation:float linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(120vh);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:.7;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+/* Sakura */
+
+.sakura{
+
+position:absolute;
+
+font-size:18px;
+
+animation:fall linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-50px) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(120vh) rotate(360deg);
+
+}
+
+}
+
+/* Sparkle */
+
+.star{
+
+position:absolute;
+
+width:3px;
+
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 2.5s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.2;
+
+transform:scale(.7);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.6);
+
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.card{
+
+padding:35px 25px;
+
+}
+
+.title{
+
+font-size:45px;
+
+}
+
+.name{
+
+font-size:28px;
+
+}
+
+.subtitle{
+
+font-size:17px;
+
+}
+
+.desc{
+
+font-size:15px;
+
+line-height:28px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="blur1"></div>
+
+<div class="blur2"></div>
+
+<div class="card" data-aos="zoom-in">
+
+<div class="title">
+Happy Birthday
+</div>
+
+<div class="subtitle">
+A Special Gift For You 🎁
+</div>
+
+<div class="name">
+❤️ Nur Azizah ❤️
+</div>
+
+<div class="desc">
+
+Website kecil ini aku buat khusus untuk seseorang yang sangat spesial di hidupku.
+
+Semoga hadiah sederhana ini bisa membuatmu tersenyum hari ini.
+
+</div>
+
+<button onclick="nextPage()">
+
+💖 Buka Hadiah
+
+</button>
+
+<div class="footer">
+
+Made with Love ❤️
+
+</div>
+
+</div>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+
+duration:1200,
+
+once:true,
+
+easing:"ease-in-out"
+
+});
+
+/* Next Page */
+
+function nextPage(){
+
+window.location.href="welcome.html";
+
+}
+
+/* Hearts */
+
+let heartCount=window.innerWidth<768?6:12;
+
+for(let i=0;i<heartCount;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.fontSize=(16+Math.random()*18)+"px";
+
+h.style.animationDuration=(8+Math.random()*5)+"s";
+
+h.style.animationDelay=Math.random()*6+"s";
+
+document.body.appendChild(h);
+
+}
+
+/* Sakura */
+
+let sakuraCount=window.innerWidth<768?6:10;
+
+for(let i=0;i<sakuraCount;i++){
+
+let s=document.createElement("div");
+
+s.className="sakura";
+
+s.innerHTML="🌸";
+
+s.style.left=Math.random()*100+"%";
+
+s.style.animationDuration=(10+Math.random()*5)+"s";
+
+s.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(s);
+
+}
+
+/* Stars */
+
+let starCount=window.innerWidth<768?18:35;
+
+for(let i=0;i<starCount;i++){
+
+let st=document.createElement("div");
+
+st.className="star";
+
+st.style.left=Math.random()*100+"%";
+
+st.style.top=Math.random()*100+"%";
+
+st.style.animationDelay=Math.random()*3+"s";
+
+document.body.appendChild(st);
+
+}
+
+</script>
+
+</body>
+
+</html>

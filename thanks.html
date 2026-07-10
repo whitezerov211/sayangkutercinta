@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Terima Kasih ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ffdbe8,#fff6fa,#ffeff5);
+min-height:100vh;
+padding:40px 18px;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow-x:hidden;
+position:relative;
+}
+.blur{
+position:fixed;
+width:360px;height:360px;border-radius:50%;
+filter:blur(120px);opacity:.35;z-index:-2;
+}
+.b1{background:#ff7da9;left:-120px;top:-120px}
+.b2{background:#ffc7df;right:-120px;bottom:-120px}
+.card{
+width:100%;
+max-width:760px;
+background:rgba(255,255,255,.30);
+backdrop-filter:blur(12px);
+border-radius:28px;
+padding:45px 35px;
+box-shadow:0 15px 45px rgba(0,0,0,.12);
+text-align:center;
+}
+h1{
+font-family:"Dancing Script",cursive;
+font-size:60px;
+color:#ff3f80;
+margin-bottom:18px;
+}
+p{
+font-size:18px;
+line-height:2;
+color:#555;
+margin:18px 0;
+text-align:justify;
+}
+.highlight{
+text-align:center;
+font-weight:700;
+color:#ff3f80;
+font-size:20px;
+}
+.signature{
+font-family:"Dancing Script",cursive;
+font-size:40px;
+color:#ff3f80;
+margin-top:30px;
+}
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:16px 36px;
+background:linear-gradient(135deg,#ff4d88,#ff7fb0);
+color:#fff;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+.btn:hover{transform:translateY(-3px)}
+.heart{
+position:fixed;
+pointer-events:none;
+animation:float 10s linear infinite;
+z-index:-1;
+}
+@keyframes float{
+0%{transform:translateY(110vh);opacity:0}
+15%{opacity:.6}
+100%{transform:translateY(-120vh);opacity:0}
+}
+@media(max-width:768px){
+body{padding:25px 14px}
+.card{padding:28px 22px}
+h1{font-size:42px}
+p{font-size:16px;line-height:1.9}
+.signature{font-size:32px}
+.btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<div class="blur b1"></div>
+<div class="blur b2"></div>
+
+<audio id="bgMusic" loop>
+<source src="assets/music/birthday.mpeg" type="audio/mpeg">
+</audio>
+
+<div class="card" data-aos="zoom-in">
+
+<h1>Terima Kasih ❤️</h1>
+
+<p data-aos="fade-up">
+Terima kasih sudah meluangkan waktu untuk membuka dan melihat hadiah kecil yang aku buat ini. Mungkin website ini sederhana, tetapi setiap halaman, setiap foto, dan setiap kata dibuat dengan penuh rasa sayang hanya untukmu.
+</p>
+
+<p data-aos="fade-up" data-aos-delay="150">
+Aku berharap hari ulang tahunmu dipenuhi kebahagiaan, kesehatan, dan banyak hal baik. Teruslah menjadi dirimu sendiri, karena itulah sosok yang selalu aku kagumi dan syukuri setiap hari.
+</p>
+
+<p class="highlight" data-aos="zoom-in" data-aos-delay="300">
+🎁 Tunggu kado dari aku beberapa hari ke depan ya, sayang. ❤️
+</p>
+
+<p data-aos="fade-up" data-aos-delay="450">
+Semoga senyummu tidak pernah hilang dan semua impianmu bisa tercapai satu per satu. Terima kasih sudah hadir dalam hidupku dan menjadi bagian dari cerita yang sangat berharga.
+</p>
+
+<div class="signature" data-aos="fade-up" data-aos-delay="600">
+I Love You Forever ❤️
+</div>
+
+<a href="index.html" class="btn" data-aos="fade-up" data-aos-delay="700">
+🏠 Kembali ke Awal
+</a>
+
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:1000,once:true,easing:"ease-in-out"});
+
+const music=document.getElementById("bgMusic");
+const t=localStorage.getItem("musicTime");
+if(t) music.currentTime=parseFloat(t);
+music.play().catch(()=>{
+ document.body.addEventListener("click",()=>music.play(),{once:true});
+});
+setInterval(()=>localStorage.setItem("musicTime",music.currentTime),250);
+
+for(let i=0;i<12;i++){
+ const h=document.createElement("div");
+ h.className="heart";
+ h.textContent="❤️";
+ h.style.left=Math.random()*100+"%";
+ h.style.fontSize=(18+Math.random()*16)+"px";
+ h.style.animationDuration=(8+Math.random()*5)+"s";
+ h.style.animationDelay=Math.random()*5+"s";
+ document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>

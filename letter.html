@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Letter ❤️</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"><link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;background:linear-gradient(135deg,#ffdbe8,#fff6fa,#ffeff5);min-height:100vh;display:flex;justify-content:center;align-items:center;padding:30px;color:#555;position:relative;overflow-x:hidden}.blur{position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(110px);opacity:.35;z-index:-1}.b1{left:-120px;top:-120px;background:#ff77aa}.b2{right:-120px;bottom:-120px;background:#ffc6df}.card{width:min(900px,100%);background:rgba(255,255,255,.3);backdrop-filter:blur(12px);border-radius:30px;padding:40px;box-shadow:0 15px 40px rgba(0,0,0,.1)}.small{text-align:center;color:#ff4d88;letter-spacing:2px;text-transform:uppercase}h1{text-align:center;font-family:"Dancing Script",cursive;font-size:58px;color:#ff3576;margin:10px 0 25px}#letter{white-space:pre-wrap;line-height:2;font-size:18px}.btns{text-align:center;margin-top:30px}button{border:none;padding:16px 36px;border-radius:40px;background:linear-gradient(135deg,#ff4d88,#ff7fae);color:#fff;font-size:17px;cursor:pointer}@media(max-width:768px){h1{font-size:42px}#letter{font-size:16px}button{width:100%}}</style></head><body><div class="blur b1"></div><div class="blur b2"></div><audio id="bgMusic" loop><source src="assets/music/birthday.mpeg" type="audio/mpeg"></audio><div class="card" data-aos="zoom-in"><div class="small">A Letter For You ❤️</div><h1>Untuk Sayangku</h1><div id="letter"></div><div class="btns"><button onclick="nextPage()">💖 Halaman Terakhir</button></div></div><script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script><script>AOS.init({duration:1200,once:true});const music=document.getElementById("bgMusic");const t=localStorage.getItem("musicTime");if(t)music.currentTime=parseFloat(t);music.play().catch(()=>document.body.addEventListener("click",()=>music.play(),{once:true}));setInterval(()=>localStorage.setItem("musicTime",music.currentTime),250);const txt=`Selamat ulang tahun, sayangku. ❤️
+
+Hari ini adalah hari yang sangat spesial, karena hari ini adalah hari lahir seseorang yang begitu berarti dalam hidupku.
+
+Aku ingin mengucapkan terima kasih karena selama ini kamu sudah hadir dan menjadi bagian dari perjalanan hidupku. Kehadiranmu membawa banyak warna, kebahagiaan, dan alasan untuk terus tersenyum setiap hari.
+
+Kita mungkin tidak selalu melewati hari-hari yang mudah. Ada saat kita tertawa bersama, ada saat kita saling diam, ada saat kita berbeda pendapat, bahkan mungkin pernah saling kecewa. Tetapi dari semua itu aku belajar bahwa setiap hubungan memang memiliki cerita suka dan duka.
+
+Terima kasih karena kamu tetap bertahan sampai hari ini. Terima kasih sudah menjadi seseorang yang selalu berusaha memahami aku, meskipun aku sadar aku masih memiliki banyak kekurangan.
+
+Aku minta maaf jika selama ini aku pernah membuatmu sedih, kecewa, atau bahkan menangis. Percayalah, itu bukanlah sesuatu yang pernah aku inginkan. Aku akan terus belajar menjadi pribadi yang lebih baik untukmu.
+
+Di hari ulang tahunmu ini, aku tidak meminta apa pun selain melihatmu bahagia. Semoga semua impianmu satu per satu menjadi kenyataan. Semoga kesehatan, rezeki, kebahagiaan, dan orang-orang baik selalu menyertaimu di setiap langkahmu.
+
+Aku berharap senyum yang ada di wajahmu hari ini tidak hanya hadir karena ulang tahunmu, tetapi juga karena kamu tahu bahwa ada seseorang yang selalu mendoakanmu dengan tulus.
+
+Website kecil ini mungkin tidak seberapa dibandingkan hadiah-hadiah yang lain. Namun setiap halaman, setiap foto, setiap animasi, dan setiap kata di dalamnya aku buat dengan penuh rasa sayang, karena aku ingin memberikan sesuatu yang berbeda dan bisa selalu kamu kenang.
+
+Terima kasih sudah menjadi dirimu sendiri. Jangan pernah berhenti menjadi pribadi yang baik, kuat, dan penuh semangat seperti yang selama ini aku kenal.
+
+Sekali lagi...
+
+Selamat ulang tahun, sayangku. ❤️
+
+Semoga hari ini menjadi awal dari tahun yang lebih indah, lebih bahagia, dan penuh dengan cerita-cerita baik.
+
+Aku akan selalu mendoakanmu, mendukungmu, dan berharap kamu selalu tersenyum.
+
+Happy Birthday, My Love.
+
+I Love You. ❤️`;let i=0,e=document.getElementById("letter");(function w(){if(i<txt.length){e.textContent+=txt.charAt(i++);setTimeout(w,55)}})();function nextPage(){document.body.style.transition="opacity .8s";document.body.style.opacity="0";setTimeout(()=>location.href="thanks.html",800);}</script></body></html>
