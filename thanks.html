@@ -124,7 +124,7 @@ Aku berharap hari ulang tahunmu dipenuhi kebahagiaan, kesehatan, dan banyak hal 
 Semoga senyummu tidak pernah hilang dan semua impianmu bisa tercapai satu per satu. Terima kasih sudah hadir dalam hidupku dan menjadi bagian dari cerita yang sangat berharga.
 </p>
 
-<div class="signature" data-aos="fade-up" data-aos-delay="600">
+<div class="signature" data-aos="fade-up" data-aos-delay="700">
 I Love You Forever ❤️
 </div>
 
@@ -136,7 +136,17 @@ I Love You Forever ❤️
 
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script>
-AOS.init({duration:1000,once:true,easing:"ease-in-out"});
+AOS.init({
+
+duration:700,
+
+once:true,
+
+offset:50,
+
+easing:"ease-out"
+
+});
 
 const music=document.getElementById("bgMusic");
 const t=localStorage.getItem("musicTime");
